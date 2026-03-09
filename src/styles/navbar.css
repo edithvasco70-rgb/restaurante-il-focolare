@@ -1,0 +1,19 @@
+.navbar{
+  position:absolute;
+  bottom:30px;
+  width:100%;
+}
+
+.navbar ul{
+  display:flex;
+  justify-content:center;
+  gap:100px;
+  list-style:none;
+}
+
+.navbar li{
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+
